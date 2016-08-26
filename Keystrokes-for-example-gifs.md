@@ -19,7 +19,7 @@
 ### Example 3
 - press `dt"` to delete everything until the first quote
 - press `L` to go to end of line (my custom mapping, default `$`)
-- pree `r,` to replace the `]` with `,`
+- press `r,` to replace the `]` with `,`
 - go back to the beginning of the line with `H` (custom, default `^`), press `f,` to find the first comma
 - press `v` to select `,` in visual mode, and mash on `<C-n>` until the last occurrence
 - press `c` followed by `<CR>` to break the line into multiple lines
