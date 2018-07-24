@@ -17,7 +17,7 @@
 - press `I` to insert at the beginning of the line
 - type `"`, move to end of line with `<End>`, type another `"` followed by `,`
 - move every cursor down one line with `<Down>`
-- hit `<Home>` then `<BS>`, now all the words are on the same line
+- move to beginning of line with `<Home>`, then hit `<BS>`, now all the words are on the same line
 - the rest is just normal Vim
 
 ### Example 3
